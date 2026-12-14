@@ -1,0 +1,16 @@
+{
+  "name": "repro-graphql-tools-webpack-loader",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate": "node repro.cjs"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "dependencies": {
+    "graphql": "16.14.2",
+    "loader-801": "npm:@graphql-tools/webpack-loader@8.0.1",
+    "loader-810": "npm:@graphql-tools/webpack-loader@8.1.0"
+  }
+}
